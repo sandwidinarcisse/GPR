@@ -1,0 +1,51 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# GPR Pipeline — .gitignore
+# ──────────────────────────────────────────────────────────────────────────────
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ─────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# ── Jupyter ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Output data & generated files ───────────────────────────────────────────
+# Keep the output/ folder itself (via .gitkeep) but ignore its contents
+output/*.csv
+output/*.parquet
+output/*.jpg
+output/*.pdf
+
+# Root-level artefacts produced by earlier pipeline runs
+*.csv
+*.parquet
+
+# ── OS artefacts ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE / editor ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Misc ─────────────────────────────────────────────────────────────────────
+*.log
+*.tmp
